@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fixmycar.vercel.app/sitemap.xml
+Sitemap: https://fixmycar.ai.vercel.app/sitemap.xml
