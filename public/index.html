@@ -10,21 +10,21 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="FwgoslkSBMbkNewUtM7tPOcwkoz7EQWKFT5BbkfiUBA">
-<title>AI Car Sound Analyzer &amp; Car Noise Diagnosis | FixMyCar</title>
-<meta name="description" content="Use FixMyCar’s free AI car sound analyzer to explore unusual engine, brake and suspension noises. Record or upload a clip and review possible causes.">
+<title>AI Car Sound Analyzer &amp; Diagnoser | Free Online Tool - FixMyCar</title>
+<meta name="description" content="Use FixMyCar’s free AI car sound analyzer to explore engine, brake and suspension noises. Record or upload a clip and review possible causes before inspection.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://fixmycarai.vercel.app/">
 <link rel="icon" type="image/png" href="/logo.png">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="AI Car Sound Analyzer &amp; Car Noise Diagnosis | FixMyCar">
-<meta property="og:description" content="Record or upload an unusual engine, brake, or suspension sound and review possible causes with FixMyCar’s free AI-assisted analyzer.">
+<meta property="og:title" content="AI Car Sound Analyzer &amp; Diagnoser | Free Online Tool - FixMyCar">
+<meta property="og:description" content="Record or upload an unusual engine, brake or suspension sound and review AI-assisted suggestions with FixMyCar’s free online car sound analyzer.">
 <meta property="og:url" content="https://fixmycarai.vercel.app/">
 <meta property="og:site_name" content="FixMyCar">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AI Car Sound Analyzer | FixMyCar">
-<meta name="twitter:description" content="Use a free AI car sound analyzer to explore possible causes of unusual engine, brake, and suspension noises.">
+<meta name="twitter:title" content="AI Car Sound Analyzer &amp; Diagnoser | FixMyCar">
+<meta name="twitter:description" content="Record or upload an unusual car noise and review possible causes with FixMyCar’s free AI-assisted sound analyzer.">
 
 <script type="application/ld+json">
 {
@@ -279,6 +279,21 @@ main { max-width: 1120px; margin: 0 auto; padding: 28px 16px 64px; }
 .sound-card h3 { font-size: 0.98rem; margin-bottom: 4px; }
 .sound-card p { font-size: 0.83rem; color: var(--muted); }
 
+.context-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.context-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+.context-card h3 { font-size: 0.98rem; margin-bottom: 6px; }
+.context-card p { color: var(--muted); font-size: 0.88rem; margin-top: 7px; }
+.context-card a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 2px; }
+
 /* Bottom CTA banner */
 .cta-banner {
   margin-top: 36px;
@@ -321,6 +336,7 @@ footer {
     flex: 0 0 72%;
     scroll-snap-align: start;
   }
+  .context-grid { grid-template-columns: 1fr; }
   .sound-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
   .sound-card { padding: 12px; }
   .cta-banner { flex-direction: row; flex-wrap: wrap; padding: 20px 16px; }
@@ -348,8 +364,8 @@ footer {
   <section class="hero">
     <div>
       <span class="badge">100% Free &bull; No App Download Required</span>
-      <h1>Free AI Car Sound Analyzer for Unusual Car Noises</h1>
-      <p>FixMyCar is a free online AI car sound analyzer that helps you investigate unusual engine, brake, and suspension noises. Record a short clip or upload an existing recording, then review possible fault areas and practical clues to discuss with a mechanic. You can optionally add an OBD2 trouble code for context. Results are AI-assisted suggestions, not a confirmed diagnosis.</p>
+      <h1>Free AI Car Sound Analyzer &amp; Diagnoser</h1>
+      <p>Use FixMyCar for AI-assisted car sound diagnosis when you hear an unusual engine, brake or suspension noise. Record a short clip or upload an existing audio or video recording, then review possible fault areas and practical observations to discuss with a mechanic. An OBD2 trouble code is optional. The analyzer provides suggestions from the sound, not confirmation that a specific part has failed.</p>
       <div class="hero-actions">
         <a href="/audio" class="btn-primary">Try AI Car Sound Analyzer &rarr;</a>
         <a href="#sounds" class="btn-secondary">Browse Common Noises</a>
@@ -389,12 +405,30 @@ footer {
 
   <section class="section" aria-labelledby="sound-analysis-heading">
     <div class="section-head">
-      <h2 id="sound-analysis-heading">What an AI car sound analyzer can — and cannot — tell you</h2>
+      <h2 id="sound-analysis-heading">Using AI for Car Sound Diagnosis</h2>
     </div>
-    <p style="color:var(--muted);max-width:78ch;margin-bottom:12px;">An AI car sound analyzer can help organize what you hear and suggest systems that may deserve attention. It cannot reliably identify every source from sound alone: different faults can produce similar noises, while road noise, microphone quality, engine design and recording position can affect the result. A recording cannot confirm a failed component, measure oil pressure, inspect a bearing or establish whether a vehicle is safe to drive.</p>
-    <p style="color:var(--muted);max-width:78ch;margin-bottom:12px;">Use the result as a starting point for a proper inspection. If the noise is severe or rapidly worsening, or appears with an oil-pressure warning, overheating, smoke, loss of power, or unusual steering or braking, stop somewhere safe and seek professional assistance.</p>
-    <h2 style="font-size:1.15rem;margin:18px 0 8px;">How to record a useful car noise</h2>
-    <p style="color:var(--muted);max-width:78ch;">Park in a safe, quiet place; keep the phone away from belts, fans, hot parts, traffic, and moving wheels; and record the sound without putting yourself or anyone else at risk. Note whether it happens at idle, during starting, while accelerating, when braking, over bumps, or at a particular road speed.</p>
+    <p style="color:var(--muted);max-width:78ch;margin-bottom:16px;">An AI car sound analyzer can help describe an unfamiliar noise and suggest vehicle systems worth checking. It is an initial troubleshooting aid: similar sounds can come from different faults, and a recording cannot replace a physical inspection or vehicle-specific tests.</p>
+    <div class="context-grid">
+      <article class="context-card">
+        <h3>Common Car Sound Types</h3>
+        <p>Compare engine ticking, knocking, rattling, whining while accelerating and clicking during starting. The sound pattern and the conditions in which it occurs both matter.</p>
+        <p><a href="/guides/car-making-ticking-sound">Ticking</a> · <a href="/guides/car-making-knocking-sound">Knocking</a> · <a href="/guides/car-making-rattling-sound">Rattling</a></p>
+        <p><a href="/guides/car-making-whining-sound-when-accelerating">Whining while accelerating</a> · <a href="/guides/car-clicking-noise-when-starting">Clicking when starting</a></p>
+      </article>
+      <article class="context-card">
+        <h3>Optional OBD2 Context</h3>
+        <p>If you already have a diagnostic trouble code from a compatible scanner, you can include it as extra context. A code identifies a monitored system or condition; it does not by itself prove which component has failed.</p>
+      </article>
+      <article class="context-card">
+        <h3>Make the Recording Useful</h3>
+        <p>Note whether the noise happens at startup, idle, acceleration, braking, turning or over bumps. Record from a safe position and keep clear of moving parts, hot components and traffic.</p>
+      </article>
+      <article class="context-card">
+        <h3>Understand the Limits</h3>
+        <p>Microphone quality, road noise, recording position, vehicle design and overlapping sounds affect what can be inferred. Treat AI results as possible explanations to discuss with a mechanic, not proof of a fault.</p>
+      </article>
+    </div>
+    <p style="color:var(--muted);max-width:78ch;margin-top:16px;">If a noise is severe or rapidly worsening, or appears with an oil-pressure warning, overheating, smoke, loss of power, or unusual steering or braking, stop somewhere safe and seek professional assistance.</p>
   </section>
 
   <section class="section" id="questions">
