@@ -1,12 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://fixmycarai.vercel.app/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://fixmycarai.vercel.app/audio</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://fixmycarai.vercel.app/guides/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://fixmycarai.vercel.app/guides/car-making-ticking-sound</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://fixmycarai.vercel.app/guides/car-making-knocking-sound</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://fixmycarai.vercel.app/guides/car-making-rattling-sound</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://fixmycarai.vercel.app/guides/car-making-whining-sound-when-accelerating</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://fixmycarai.vercel.app/guides/car-clicking-noise-when-starting</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://fixmycarai.vercel.app/guides/rod-knock-vs-lifter-tick</loc><lastmod>2026-12-24</lastmod></url>
-</urlset>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>https://fixmycarai.vercel.app/sitemap-home.xml</loc><lastmod>2026-12-26</lastmod></sitemap>
+  <sitemap><loc>https://fixmycarai.vercel.app/sitemap-audio.xml</loc><lastmod>2026-12-26</lastmod></sitemap>
+  <sitemap><loc>https://fixmycarai.vercel.app/sitemap-guides.xml</loc><lastmod>2026-12-26</lastmod></sitemap>
+</sitemapindex>
