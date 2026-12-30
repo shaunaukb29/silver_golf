@@ -61,8 +61,8 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type":"Question","name":"What is a car noise identifier?","acceptedAnswer":{"@type":"Answer","text":"A car noise identifier is a tool that analyzes a recording of an unusual vehicle sound and suggests possible areas to investigate. FixMyCarAI assesses a vehicle sound recording and can use an OBD-II trouble code supplied alongside it as additional diagnostic context; the result is not a confirmed mechanical diagnosis."}},
-    {"@type":"Question","name":"Can AI diagnose the exact problem with my car?","acceptedAnswer":{"@type":"Answer","text":"No. A recording cannot confirm the exact failed part. Different faults can produce similar sounds, and a technician may need to inspect the vehicle, check diagnostic data or perform mechanical tests. Use the suggestions to describe the symptom and plan an appropriate inspection."}},
+    {"@type":"Question","name":"What is a car noise identifier?","acceptedAnswer":{"@type":"Answer","text":"A car noise identifier is a tool that analyzes a recording of an unusual vehicle sound and suggests possible areas to investigate. FixMyCarAI analyzes a vehicle sound recording and can consider an OBD-II trouble code supplied alongside it as additional diagnostic context to help refine the assessment; the result is not a confirmed mechanical diagnosis."}},
+    {"@type":"Question","name":"Can AI diagnose the exact problem with my car?","acceptedAnswer":{"@type":"Answer","text":"No. A recording and an OBD-II code provide useful diagnostic evidence, but they cannot confirm the exact failed part on their own. Different faults can produce similar sounds, and a technician may need to inspect the vehicle or perform mechanical tests. Use the suggestions to plan an appropriate inspection."}},
     {"@type":"Question","name":"What car noises can I analyze?","acceptedAnswer":{"@type":"Answer","text":"You can use the analyzer to explore unusual engine, brake, suspension, starting, squealing, ticking, knocking, rattling and whining sounds. What can be inferred depends on the recording and the conditions in which the noise occurs."}},
     {"@type":"Question","name":"Can I use my phone to record the sound?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can record a clip with a phone microphone or upload an existing audio or video recording. Keep the phone in a safe position, avoid touching moving or hot parts, and capture the noise without putting yourself near traffic or an unsafe vehicle."}},
     {"@type":"Question","name":"Do I need an OBD2 scanner?","acceptedAnswer":{"@type":"Answer","text":"No. A sound recording is the primary input and can be analyzed on its own. When you have an OBD-II trouble code from a compatible scanner, add it alongside the sound. It supplies additional vehicle diagnostic context and can help refine the assessment, but it does not by itself prove which component has failed."}},
@@ -367,17 +367,17 @@ footer {
   </div>
 
   <div class="trust-strip" aria-label="FixMyCar analyzer details">
-    <div><span class="trust-value">40,000+</span><span class="trust-label">Users have tested the product</span></div>
+    <div><span class="trust-value">40,000+</span><span class="trust-label">Earlier Carithm version tested by users</span></div>
     <div><span class="trust-value">Workshop experience</span><span class="trust-label">Builder background</span></div>
     <div><span class="trust-value">Free</span><span class="trust-label">Browser-based access</span></div>
-    <div><span class="trust-value">OBD2 optional</span><span class="trust-label">Code adds context</span></div>
+    <div><span class="trust-value">Sound + OBD-II</span><span class="trust-label">Combined diagnostic inputs</span></div>
   </div>
   <p class="trust-context">FixMyCarAI carries forward the same core car sound diagnosis product previously developed under the Carithm name, now under a new brand and company identity. The earlier Carithm version was tested by more than 40,000 users. The product builder has experience working with automotive workshops and developing diagnostic software. <a href="/about/">About the product and builder</a> · <a href="/methodology/">How sound and OBD-II diagnosis work together</a> · <a href="/privacy/">Recording privacy</a>.</p>
 
   <section class="tool-wrap" aria-label="Interactive AI Car Sound Analyzer">
     <div class="tool-facade" id="toolFacade">
       <h2>AI Acoustic Car Noise Analyzer</h2>
-      <p>Load the interactive analyzer below. You can record a sound with your phone or upload an audio/video clip; an OBD2 code is optional.</p>
+      <p>Load the interactive analyzer below. Record or upload the vehicle sound, then add an OBD-II trouble code when available to provide additional diagnostic context.</p>
       <button type="button" class="launch-btn" id="launchToolBtn">Load Sound Analyzer &rarr;</button>
       <p style="margin:14px 0 0;font-size:.84rem;">Prefer to open it separately? <a href="https://heidi23982-5vovybvpxghzdhuduaairo.streamlit.app/" target="_blank" rel="noopener noreferrer" style="color:var(--accent-dark);font-weight:700;text-decoration:underline;">Open the analyzer directly</a>.</p>
     </div>
@@ -565,7 +565,7 @@ footer {
       </div>
       <div class="faq-item">
         <h3>Does an OBD-II code improve the assessment?</h3>
-        <p>No. A trouble code is optional. Add one only if you already have it; a code gives extra context but does not prove which part has failed.</p>
+        <p>A trouble code can help refine the sound-based assessment by adding a second diagnostic signal. You can still analyze a recording on its own. A code points to a monitored system or condition and does not, by itself, prove which component has failed.</p>
       </div>
       <div class="faq-item">
         <h3>Does background noise affect the result?</h3>
