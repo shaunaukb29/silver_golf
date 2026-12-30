@@ -10,29 +10,29 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="FwgoslkSBMbkNewUtM7tPOcwkoz7EQWKFT5BbkfiUBA">
-<title>Free Online Car Noise Identifier &amp; Sound Analyzer | FixMyCar</title>
-<meta name="description" content="Record or upload an unusual engine, brake, suspension or exhaust sound. FixMyCar’s free AI car noise identifier suggests possible fault areas and helps you prepare for an inspection.">
+<title>Free AI Car Noise Identifier &amp; Sound Diagnoser | FixMyCarAI</title>
+<meta name="description" content="Record or upload an unusual engine, brake, suspension or exhaust sound. FixMyCarAI’s free AI car noise identifier suggests possible fault areas and helps you prepare for an inspection.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://fixmycarai.vercel.app/audio">
 <link rel="icon" type="image/png" href="/logo.png">
 <link rel="preconnect" href="https://heidi23982-5vovybvpxghzdhuduaairo.streamlit.app">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="Free Online Car Noise Identifier &amp; Sound Analyzer | FixMyCar">
-<meta property="og:description" content="Record or upload an engine, brake, or suspension sound and explore possible causes with FixMyCar's free online analyzer.">
+<meta property="og:title" content="Free AI Car Noise Identifier &amp; Sound Diagnoser | FixMyCarAI">
+<meta property="og:description" content="Record or upload a car noise and explore possible causes with FixMyCarAI’s free AI-assisted analyzer.">
 <meta property="og:url" content="https://fixmycarai.vercel.app/audio">
-<meta property="og:site_name" content="FixMyCar">
+<meta property="og:site_name" content="FixMyCarAI">
 <meta property="og:locale" content="en_US">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Free Online Car Noise Identifier | FixMyCar">
-<meta name="twitter:description" content="Record or upload a car noise and explore possible mechanical causes with FixMyCar.">
+<meta name="twitter:title" content="Free AI Car Noise Identifier | FixMyCarAI">
+<meta name="twitter:description" content="Record or upload a car noise and explore possible causes with FixMyCarAI.">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  "name": "FixMyCar AI Car Sound Diagnoser",
+  "name": "FixMyCarAI Car Sound Diagnoser",
   "url": "https://fixmycarai.vercel.app/audio",
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "Web",
@@ -61,7 +61,7 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type":"Question","name":"What is a car noise identifier?","acceptedAnswer":{"@type":"Answer","text":"A car noise identifier is a tool that analyzes a recording of an unusual vehicle sound and suggests possible areas to investigate. FixMyCar provides AI-assisted suggestions from an audio or video clip; the result is a starting point for troubleshooting, not a confirmed mechanical diagnosis."}},
+    {"@type":"Question","name":"What is a car noise identifier?","acceptedAnswer":{"@type":"Answer","text":"A car noise identifier is a tool that analyzes a recording of an unusual vehicle sound and suggests possible areas to investigate. FixMyCarAI provides AI-assisted suggestions from an audio or video clip; the result is a starting point for troubleshooting, not a confirmed mechanical diagnosis."}},
     {"@type":"Question","name":"Can AI diagnose the exact problem with my car?","acceptedAnswer":{"@type":"Answer","text":"No. A recording cannot confirm the exact failed part. Different faults can produce similar sounds, and a technician may need to inspect the vehicle, check diagnostic data or perform mechanical tests. Use the suggestions to describe the symptom and plan an appropriate inspection."}},
     {"@type":"Question","name":"What car noises can I analyze?","acceptedAnswer":{"@type":"Answer","text":"You can use the analyzer to explore unusual engine, brake, suspension, starting, squealing, ticking, knocking, rattling and whining sounds. What can be inferred depends on the recording and the conditions in which the noise occurs."}},
     {"@type":"Question","name":"Can I use my phone to record the sound?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can record a clip with a phone microphone or upload an existing audio or video recording. Keep the phone in a safe position, avoid touching moving or hot parts, and capture the noise without putting yourself near traffic or an unsafe vehicle."}},
@@ -220,9 +220,14 @@ footer {
   border-top: 1px solid var(--border);
   display: flex;
   justify-content: space-between;
+  flex-wrap:wrap;
+  gap:14px 24px;
   font-size: 0.82rem;
   color: var(--muted);
 }
+.footer-links{display:flex;gap:10px 15px;flex-wrap:wrap}
+.footer-links a{color:var(--muted);font-weight:650;text-decoration:none}
+.footer-links a:hover{color:var(--ink)}
 
 
 /* Editorial content adapted from the stronger Audio Intelligence page structure. */
@@ -257,6 +262,8 @@ footer {
 .trust-strip > div { padding: 13px 10px; text-align: center; border-right: 1px solid var(--border); }
 .trust-strip > div:last-child { border-right: 0; }
 .trust-value { display: block; font-size: .92rem; font-weight: 800; color: var(--accent-dark); }
+.trust-context{margin:-6px 0 22px;padding:0 2px;color:var(--muted);font-size:.87rem;max-width:90ch}
+.trust-context a{color:var(--accent-dark);font-weight:700;text-decoration:underline;text-underline-offset:2px}
 .trust-label { display: block; margin-top: 2px; color: var(--muted); font-size: .72rem; }
 .content-section { margin: 34px 0; }
 .content-section > h2 { font-size: 1.28rem; letter-spacing: -.02em; margin-bottom: 8px; }
@@ -314,6 +321,7 @@ footer {
 
 @media (max-width: 768px) {
   .tool-wrap, .tool-iframe { height: 680px; }
+  footer{align-items:flex-start;flex-direction:column}
   .info-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
   .info-card { padding: 12px; }
 
@@ -345,6 +353,7 @@ footer {
       <a href="#faq">FAQ</a>
       <a href="/guides/rod-knock-vs-lifter-tick">Engine Guide</a>
       <a href="/">Overview</a>
+      <a href="/about/">About</a>
     </nav>
   </div>
 </header>
@@ -353,16 +362,17 @@ footer {
   <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Car Noise Identifier</span></nav>
   <div class="page-intro">
     <span class="eyebrow">Free online car sound analysis</span>
-    <h1>Free Online Car Noise Identifier</h1>
+    <h1>Free AI Car Noise Identifier &amp; Sound Diagnoser</h1>
     <p>Record or upload a sound from your engine, brakes, or suspension to explore possible causes. Add an OBD2 trouble code if you already have one. The analyzer provides AI-assisted suggestions to help you describe the symptom and prepare for a mechanic's inspection—not a confirmed diagnosis.</p>
   </div>
 
   <div class="trust-strip" aria-label="FixMyCar analyzer details">
-    <div><span class="trust-value">Free</span><span class="trust-label">Browser-based tool</span></div>
-    <div><span class="trust-value">No app</span><span class="trust-label">Nothing to install</span></div>
+    <div><span class="trust-value">40,000+</span><span class="trust-label">Users have tested the product</span></div>
+    <div><span class="trust-value">Workshop experience</span><span class="trust-label">Builder background</span></div>
+    <div><span class="trust-value">Free</span><span class="trust-label">Browser-based access</span></div>
     <div><span class="trust-value">OBD2 optional</span><span class="trust-label">Code adds context</span></div>
-    <div><span class="trust-value">Phone or desktop</span><span class="trust-label">Record or upload</span></div>
   </div>
+  <p class="trust-context">FixMyCarAI was built by a product developer with experience working with automotive workshops and developing vehicle diagnostic and maintenance software. The product has been tested with more than 40,000 users; this is a product-testing milestone, not an independently verified accuracy score. <a href="/about/">About the builder</a> · <a href="/methodology/">How the analyzer works</a> · <a href="/privacy/">Recording privacy</a>.</p>
 
   <section class="tool-wrap" aria-label="Interactive AI Car Sound Analyzer">
     <div class="tool-facade" id="toolFacade">
@@ -581,8 +591,8 @@ footer {
 </main>
 
 <footer>
-  <span>&copy; 2026 FixMyCarAI</span>
-  <a href="/">AI Car Sound Diagnosis Home</a>
+  <span>&copy; 2026 FixMyCarAI · AI-assisted triage, not a physical inspection.</span>
+  <nav class="footer-links" aria-label="Footer"><a href="/about/">About</a><a href="/methodology/">Methodology</a><a href="/guides/">Guides</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/">Home</a></nav>
 </footer>
 
 <script>
