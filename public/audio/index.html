@@ -11,7 +11,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="FwgoslkSBMbkNewUtM7tPOcwkoz7EQWKFT5BbkfiUBA">
 <title>Free Online Car Noise Identifier &amp; Sound Analyzer | FixMyCar</title>
-<meta name="description" content="Use this free online car noise identifier to record or upload an engine, brake, or suspension sound. Review AI-assisted suggestions and practical next steps without downloading an app.">
+<meta name="description" content="Record or upload an unusual engine, brake, suspension or exhaust sound. FixMyCar’s free AI car noise identifier suggests possible fault areas and helps you prepare for an inspection.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://fixmycarai.vercel.app/audio">
 <link rel="icon" type="image/png" href="/logo.png">
@@ -42,6 +42,36 @@
     "priceCurrency": "USD"
   },
   "description": "Free online AI car noise analyzer. Upload or record engine, brake, or suspension sounds and optionally enter OBD2 codes."
+}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fixmycarai.vercel.app/"},
+    {"@type": "ListItem", "position": 2, "name": "Car Noise Identifier", "item": "https://fixmycarai.vercel.app/audio"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"What is a car noise identifier?","acceptedAnswer":{"@type":"Answer","text":"A car noise identifier is a tool that analyzes a recording of an unusual vehicle sound and suggests possible areas to investigate. FixMyCar provides AI-assisted suggestions from an audio or video clip; the result is a starting point for troubleshooting, not a confirmed mechanical diagnosis."}},
+    {"@type":"Question","name":"Can AI diagnose the exact problem with my car?","acceptedAnswer":{"@type":"Answer","text":"No. A recording cannot confirm the exact failed part. Different faults can produce similar sounds, and a technician may need to inspect the vehicle, check diagnostic data or perform mechanical tests. Use the suggestions to describe the symptom and plan an appropriate inspection."}},
+    {"@type":"Question","name":"What car noises can I analyze?","acceptedAnswer":{"@type":"Answer","text":"You can use the analyzer to explore unusual engine, brake, suspension, starting, squealing, ticking, knocking, rattling and whining sounds. What can be inferred depends on the recording and the conditions in which the noise occurs."}},
+    {"@type":"Question","name":"Can I use my phone to record the sound?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can record a clip with a phone microphone or upload an existing audio or video recording. Keep the phone in a safe position, avoid touching moving or hot parts, and capture the noise without putting yourself near traffic or an unsafe vehicle."}},
+    {"@type":"Question","name":"Do I need an OBD2 scanner?","acceptedAnswer":{"@type":"Answer","text":"No. An OBD2 trouble code is optional. If you already have a code from a compatible scanner, you can add it as extra context. A code points to a monitored system or condition and does not, by itself, identify the failed component."}},
+    {"@type":"Question","name":"Does background noise affect car sound analysis?","acceptedAnswer":{"@type":"Answer","text":"Yes. Wind, traffic, voices, handling noise and other overlapping sounds can make a recording harder to interpret. A short, clear recording that captures the noise and its operating condition is usually more useful than a long clip with unrelated audio."}},
+    {"@type":"Question","name":"Can a sound analyzer tell me whether my car is safe to drive?","acceptedAnswer":{"@type":"Answer","text":"No. Do not use an audio result to decide that a vehicle is safe. If you notice impaired braking or steering, smoke, overheating, an oil-pressure warning, sudden loss of power or a severe worsening noise, stop somewhere safe and seek professional help."}},
+    {"@type":"Question","name":"What details should I note when recording a car noise?","acceptedAnswer":{"@type":"Answer","text":"Note when the sound happens: at startup, idle, acceleration, braking, turning, over bumps or at a particular road speed. Also note whether the engine is cold or warm and where the sound seems to come from, if you can do so safely."}},
+    {"@type":"Question","name":"Is the FixMyCar sound analyzer free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The FixMyCar online car sound analyzer is free to use in a browser and does not require a separate app download."}},
+    {"@type":"Question","name":"What if the embedded analyzer does not load?","acceptedAnswer":{"@type":"Answer","text":"Use the Open the analyzer in a new tab link below the embed. The interactive workspace is hosted separately, so browser settings or the external service can sometimes affect embedded loading."}}
+  ]
 }
 </script>
 
@@ -194,10 +224,103 @@ footer {
   color: var(--muted);
 }
 
+
+/* Editorial content adapted from the stronger Audio Intelligence page structure. */
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  color: var(--muted);
+  font-size: 0.82rem;
+  margin: 0 0 14px;
+}
+.breadcrumb a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 2px; }
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: var(--accent-dark);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+.trust-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 16px 0 20px;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.trust-strip > div { padding: 13px 10px; text-align: center; border-right: 1px solid var(--border); }
+.trust-strip > div:last-child { border-right: 0; }
+.trust-value { display: block; font-size: .92rem; font-weight: 800; color: var(--accent-dark); }
+.trust-label { display: block; margin-top: 2px; color: var(--muted); font-size: .72rem; }
+.content-section { margin: 34px 0; }
+.content-section > h2 { font-size: 1.28rem; letter-spacing: -.02em; margin-bottom: 8px; }
+.content-lead { color: var(--muted); max-width: 82ch; margin-bottom: 16px; }
+.method-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.method-card, .pattern-card, .recording-card, .result-card {
+  min-width: 0;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.method-card .step-label, .recording-card .step-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--accent-dark);
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .04em;
+}
+.method-card h3, .pattern-card h3, .recording-card h3, .result-card h3 {
+  font-size: .96rem;
+  line-height: 1.3;
+  margin-bottom: 6px;
+}
+.method-card p, .pattern-card p, .recording-card p, .result-card p {
+  color: var(--muted);
+  font-size: .84rem;
+}
+.pattern-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.pattern-card a { color: var(--accent-dark); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+.recording-grid, .result-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.content-callout {
+  margin-top: 16px;
+  padding: 16px 18px;
+  background: var(--accent-soft);
+  border: 1px solid #a7f3d0;
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
+}
+.content-callout strong { display: block; margin-bottom: 4px; color: var(--ink); }
+.content-callout p { color: var(--muted); font-size: .88rem; }
+.safety-callout {
+  margin-top: 16px;
+  padding: 16px 18px;
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-left: 4px solid var(--warn);
+  border-radius: 10px;
+}
+.safety-callout strong { display: block; margin-bottom: 4px; color: #9a3412; }
+.safety-callout p { color: #7c2d12; font-size: .88rem; }
+.section-links { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 12px; }
+.section-links a { color: var(--accent-dark); font-size: .87rem; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+
 @media (max-width: 768px) {
   .tool-wrap, .tool-iframe { height: 680px; }
   .info-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
   .info-card { padding: 12px; }
+
+  .trust-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .trust-strip > div:nth-child(2) { border-right: 0; }
+  .trust-strip > div:nth-child(-n+2) { border-bottom: 1px solid var(--border); }
+  .method-grid, .pattern-grid, .recording-grid, .result-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .faq-list {
     display: flex;
     overflow-x: auto;
@@ -217,6 +340,8 @@ footer {
       <img src="/logo.png" alt="FixMyCarAI" width="43" height="32" style="height:32px;width:auto;display:block;">
     </a>
     <nav class="nav-links" aria-label="Primary">
+      <a href="#workflow">How it works</a>
+      <a href="#recording">Recording tips</a>
       <a href="#faq">FAQ</a>
       <a href="/guides/rod-knock-vs-lifter-tick">Engine Guide</a>
       <a href="/">Overview</a>
@@ -225,9 +350,18 @@ footer {
 </header>
 
 <main>
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Car Noise Identifier</span></nav>
   <div class="page-intro">
+    <span class="eyebrow">Free online car sound analysis</span>
     <h1>Free Online Car Noise Identifier</h1>
     <p>Record or upload a sound from your engine, brakes, or suspension to explore possible causes. Add an OBD2 trouble code if you already have one. The analyzer provides AI-assisted suggestions to help you describe the symptom and prepare for a mechanic's inspection—not a confirmed diagnosis.</p>
+  </div>
+
+  <div class="trust-strip" aria-label="FixMyCar analyzer details">
+    <div><span class="trust-value">Free</span><span class="trust-label">Browser-based tool</span></div>
+    <div><span class="trust-value">No app</span><span class="trust-label">Nothing to install</span></div>
+    <div><span class="trust-value">OBD2 optional</span><span class="trust-label">Code adds context</span></div>
+    <div><span class="trust-value">Phone or desktop</span><span class="trust-label">Record or upload</span></div>
   </div>
 
   <section class="tool-wrap" aria-label="Interactive AI Car Sound Analyzer">
@@ -266,6 +400,124 @@ footer {
     </div>
   </section>
 
+
+  <section class="content-section" id="workflow">
+    <h2>How AI-assisted car sound analysis works</h2>
+    <p class="content-lead">A noise is more useful when it is considered alongside the conditions in which it happens. A hum that follows road speed, for example, is a different clue from a ticking sound that follows engine speed. FixMyCar lets you submit the recording itself, then review possible fault areas rather than relying only on a written description.</p>
+    <div class="method-grid">
+      <article class="method-card">
+        <span class="step-label">01 · CAPTURE</span>
+        <h3>Record or upload the sound</h3>
+        <p>Use a short audio or video clip that contains the unusual sound. A clear sample gives the analyzer more useful acoustic information to work with.</p>
+      </article>
+      <article class="method-card">
+        <span class="step-label">02 · ADD CONTEXT</span>
+        <h3>Describe when it happens</h3>
+        <p>Think about startup, idle, acceleration, braking, turning or bumps. An existing OBD2 trouble code can be added as optional context.</p>
+      </article>
+      <article class="method-card">
+        <span class="step-label">03 · REVIEW</span>
+        <h3>Explore possible fault areas</h3>
+        <p>Use the AI-assisted suggestions as a shortlist for further checks and a clearer conversation with a mechanic—not as proof that a particular part has failed.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="content-section" id="sound-patterns">
+    <h2>What kind of car noise are you hearing?</h2>
+    <p class="content-lead">The timing and character of a sound can help organize the next checks. These guides explain common patterns and the details worth noting before you interpret an analyzer result.</p>
+    <div class="pattern-grid">
+      <article class="pattern-card">
+        <h3>Ticking or tapping</h3>
+        <p>Note whether it follows engine speed, is strongest on a cold start, or changes after the engine warms up.</p>
+        <p><a href="/guides/car-making-ticking-sound">Read the ticking-noise guide</a></p>
+      </article>
+      <article class="pattern-card">
+        <h3>Knocking or clunking</h3>
+        <p>Record whether the knock occurs under acceleration, at idle, over bumps, or while turning. Those situations point to different checks.</p>
+        <p><a href="/guides/car-making-knocking-sound">Read the knocking-noise guide</a></p>
+      </article>
+      <article class="pattern-card">
+        <h3>Whining or humming</h3>
+        <p>Notice whether the pitch changes with engine RPM, vehicle speed, steering input or load.</p>
+        <p><a href="/guides/car-making-whining-sound-when-accelerating">Read the acceleration-whine guide</a></p>
+      </article>
+      <article class="pattern-card">
+        <h3>Squealing or squeaking</h3>
+        <p>Describe whether it happens during braking, at startup, while turning, or continuously as the vehicle moves.</p>
+        <p><a href="/guides/car-squealing-noise">Read the squealing-noise guide</a></p>
+      </article>
+      <article class="pattern-card">
+        <h3>Rattling or vibration</h3>
+        <p>Try to distinguish a rattle from the engine bay, underneath the vehicle, or around the wheels—without moving close to unsafe areas.</p>
+        <p><a href="/guides/car-making-rattling-sound">Read the rattling-noise guide</a></p>
+      </article>
+      <article class="pattern-card">
+        <h3>Clicking when starting</h3>
+        <p>Note whether you hear one click, repeated rapid clicks, or clicking alongside a slow or failed start.</p>
+        <p><a href="/guides/car-clicking-noise-when-starting">Read the starting-click guide</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="content-section" id="recording">
+    <h2>How to record a useful car-noise clip</h2>
+    <p class="content-lead">You do not need studio-quality audio. Aim for a recording that captures the sound clearly and gives enough context to understand when it occurs.</p>
+    <div class="recording-grid">
+      <article class="recording-card">
+        <span class="step-label">RECORD SAFELY</span>
+        <h3>Keep a safe distance</h3>
+        <p>Park somewhere safe before recording where possible. Never reach into an engine bay, approach moving belts or fans, crawl under an unsupported vehicle, or stand in traffic to get closer to a sound.</p>
+      </article>
+      <article class="recording-card">
+        <span class="step-label">CAPTURE THE EVENT</span>
+        <h3>Include the moment the noise occurs</h3>
+        <p>A short clip is often easier to review than a long recording. Capture the startup, idle, braking, turn or bump that triggers the sound, where it is safe to do so.</p>
+      </article>
+      <article class="recording-card">
+        <span class="step-label">REDUCE DISTRACTIONS</span>
+        <h3>Limit unrelated noise</h3>
+        <p>Turn off music and avoid handling the phone while recording. Wind, voices, road noise and microphone movement can overlap with the sound you are trying to capture.</p>
+      </article>
+      <article class="recording-card">
+        <span class="step-label">NOTE THE CONTEXT</span>
+        <h3>Write down what the car was doing</h3>
+        <p>Record whether the engine was cold or warm, whether the vehicle was moving, and whether the sound changed with RPM, speed, braking or steering.</p>
+      </article>
+    </div>
+    <div class="content-callout">
+      <strong>A note about recording near the engine</strong>
+      <p>Do not place a phone or your hands near belts, fans, pulleys, hot exhaust parts or other moving components. Ask another person to help only when they can do so from a safe position.</p>
+    </div>
+  </section>
+
+  <section class="content-section" id="understanding-results">
+    <h2>How to interpret a possible car-noise result</h2>
+    <p class="content-lead">An AI sound result is most useful when it helps you ask better questions—not when it is treated as a parts order. Similar noises can come from different systems, and a recording cannot show every mechanical condition.</p>
+    <div class="result-grid">
+      <article class="result-card">
+        <h3>Possible cause is not confirmed failure</h3>
+        <p>A suggested area is a hypothesis to check. A physical inspection, scan data or a mechanical test may be needed to identify the actual cause.</p>
+      </article>
+      <article class="result-card">
+        <h3>Conditions change the interpretation</h3>
+        <p>Whether a noise follows engine RPM, road speed, braking, turning or suspension movement can matter as much as whether it sounds like a tick, knock or hum.</p>
+      </article>
+      <article class="result-card">
+        <h3>Use codes as supporting context</h3>
+        <p>An OBD2 code can help describe a monitored system or condition, but it does not automatically identify the component that needs replacement.</p>
+      </article>
+      <article class="result-card">
+        <h3>Unclear evidence should stay unclear</h3>
+        <p>Wind, traffic, overlapping sounds and recording position can limit what can be inferred. Do not force one explanation when the evidence is not enough.</p>
+      </article>
+    </div>
+    <div class="safety-callout" id="safety">
+      <strong>When not to rely on an audio result</strong>
+      <p>If braking or steering feels impaired, the engine is overheating, an oil-pressure warning appears, smoke is present, power drops suddenly, or a severe noise is rapidly worsening, stop somewhere safe and seek professional assistance. Do not use an audio analysis to decide that the vehicle is safe to continue driving.</p>
+    </div>
+  </section>
+
   <section aria-label="Car noise diagnosis guides" style="margin:0 0 28px;">
     <h2 style="font-size:1.2rem;margin-bottom:12px;">Guides to common car noises</h2>
     <div class="info-grid">
@@ -279,19 +531,50 @@ footer {
     </div>
   </section>
 
-  <section id="faq" aria-label="Frequently Asked Questions">
+
+  <section id="faq" aria-label="Frequently Asked Questions" class="content-section">
+    <h2>Car noise identifier: frequently asked questions</h2>
+    <p class="content-lead">Common questions about using a recording to investigate unusual vehicle sounds.</p>
     <div class="faq-list">
       <div class="faq-item">
-        <h3>How does it work?</h3>
-        <p>Upload or record a short clip to receive AI-assisted suggestions about possible noise sources. A sound alone cannot confirm a failed component.</p>
+        <h3>What is a car noise identifier?</h3>
+        <p>It is a tool for reviewing an actual vehicle-sound recording and exploring possible sources. FixMyCar provides AI-assisted suggestions to help you describe the symptom and decide what may need inspection.</p>
       </div>
       <div class="faq-item">
-        <h3>Is it really free?</h3>
-        <p>Yes. The online car noise analyzer is free to use in your browser; no separate app download is needed.</p>
+        <h3>Can AI diagnose the exact problem with my car?</h3>
+        <p>No. Sound analysis cannot confirm the exact failed component. Treat the result as an initial clue and have important or persistent symptoms checked in person.</p>
       </div>
       <div class="faq-item">
-        <h3>Do I need an OBD2 tool?</h3>
-        <p>No. An OBD2 code is optional context. Use one only if you have already read it with a compatible scanner.</p>
+        <h3>What car noises can I analyze?</h3>
+        <p>Use it to explore unusual engine, brake, suspension and starting sounds, including ticking, knocking, squealing, rattling, clicking, whining and humming. Results depend on the clip and its context.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can I use my phone to record the sound?</h3>
+        <p>Yes. Record with your phone microphone or upload an existing audio or video clip. Keep the device in a safe position and never approach moving or hot parts to capture a sound.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Do I need an OBD2 scanner?</h3>
+        <p>No. A trouble code is optional. Add one only if you already have it; a code gives extra context but does not prove which part has failed.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Does background noise affect the result?</h3>
+        <p>It can. Wind, traffic, voices and handling noise may mask the sound. A short clip that captures the event clearly is more useful than a long recording with unrelated audio.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can the analyzer tell me whether the car is safe to drive?</h3>
+        <p>No. If braking or steering is affected, smoke or overheating occurs, an oil-pressure warning appears, or a severe noise worsens, stop safely and seek professional assistance.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What details should I note before uploading?</h3>
+        <p>Note whether the noise happens at startup, idle, acceleration, braking, turning, over bumps or at a certain speed. Also note whether the engine is cold or warm and where the sound seems to originate, if safe.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is the FixMyCar sound analyzer free?</h3>
+        <p>Yes. The online analyzer is free to use in a browser and does not require a separate app download.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What if the embedded tool does not load?</h3>
+        <p>Use the “open the sound analyzer in a new tab” link below the tool. The interactive workspace is hosted separately, so browser settings or the external service may affect the embedded view.</p>
       </div>
     </div>
   </section>
