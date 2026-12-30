@@ -31,9 +31,19 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebSite",
+      "@type": "Organization",
+      "@id": "https://fixmycarai.vercel.app/#organization",
       "name": "FixMyCarAI",
-      "url": "https://fixmycarai.vercel.app/"
+      "url": "https://fixmycarai.vercel.app/",
+      "logo": "https://fixmycarai.vercel.app/logo.png",
+      "description": "A free AI-assisted car sound diagnoser designed to help drivers explore possible causes of unusual vehicle noises."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fixmycarai.vercel.app/#website",
+      "name": "FixMyCarAI",
+      "url": "https://fixmycarai.vercel.app/",
+      "publisher": {"@id": "https://fixmycarai.vercel.app/#organization"}
     },
     {
       "@type": "WebApplication",
@@ -41,6 +51,7 @@
       "url": "https://fixmycarai.vercel.app/audio",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Web browser",
+      "publisher": {"@id": "https://fixmycarai.vercel.app/#organization"},
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -500,6 +511,7 @@ footer {
     <p style="color:var(--muted);max-width:78ch;margin:6px 0 0;">Yes. You can open the <a href="/audio">free car sound analyzer</a> in your browser without downloading an app.</p>
   </section>
 
+  <!-- FIXMYCAR_AUDIO_EXAMPLES_SLOT: Insert permission-cleared, accurately labelled audio example cards here after the recordings and provenance notes are supplied. Do not publish sample audio or diagnosis claims until reviewed. -->
   <section class="section" id="sounds">
     <div class="section-head">
       <h2>Common Car Noises We Analyze</h2>
