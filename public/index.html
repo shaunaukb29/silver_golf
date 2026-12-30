@@ -512,7 +512,70 @@ footer {
     <p style="color:var(--muted);max-width:78ch;margin:6px 0 0;">Yes. You can open the <a href="/audio">free car sound analyzer</a> in your browser without downloading an app.</p>
   </section>
 
-  <!-- FIXMYCAR_AUDIO_EXAMPLES_SLOT: Insert permission-cleared, accurately labelled audio example cards here after the recordings and provenance notes are supplied. Do not publish sample audio or diagnosis claims until reviewed. -->
+  <style>
+    .audio-lib-grid{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+    .audio-lib-card{flex:0 0 280px;scroll-snap-align:start;background:var(--surface,#fff);border:1px solid var(--border,#cbd5e1);border-radius:var(--radius,12px);padding:16px;display:flex;flex-direction:column;gap:8px}
+    .audio-lib-tag{display:inline-block;align-self:flex-start;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:3px 8px;border-radius:999px;background:#ecfdf5;color:#047857}
+    .audio-lib-card h3{font-size:1rem;margin:2px 0 0;line-height:1.3}
+    .audio-lib-card p{font-size:.86rem;color:var(--muted,#475569);margin:0;line-height:1.45}
+    .audio-lib-card audio{width:100%;height:38px;margin-top:4px}
+    .audio-lib-cta{font-size:.84rem;font-weight:700;color:#047857;text-decoration:none;margin-top:auto;padding-top:4px}
+    .audio-lib-note{font-size:.82rem;color:var(--muted,#475569);margin-top:10px}
+  </style>
+  <section class="section" id="audio-examples" aria-label="Real Car Noise Audio Examples">
+    <div class="section-head">
+      <h2>Real Car Noise Examples</h2>
+      <span>Swipe to compare &rarr;</span>
+    </div>
+    <p class="audio-lib-note" style="margin-top:0;margin-bottom:12px">Listen to real vehicle recordings to compare sound character, timing, and pitch. Similar noises can come from different mechanical causes, so never rely on audio alone to confirm a failed part.</p>
+    <div class="audio-lib-grid">
+      <article class="audio-lib-card">
+        <span class="audio-lib-tag">Knocking</span>
+        <h3>Deep Metallic Knocking Sound</h3>
+        <p><strong>When it may occur:</strong> Often noticed at idle or under light throttle as engine RPM rises.</p>
+        <p><strong>What to listen for:</strong> A lower-pitched, rhythmic knock whose cadence speeds up with engine speed.</p>
+        <audio controls preload="none" aria-label="Deep metallic engine knocking recording">
+          <source src="/audio/examples/engine-knocking-sample.mp3" type="audio/mpeg">
+          Your browser does not support audio playback. <a href="/audio/examples/engine-knocking-sample.mp3">Download MP3</a>.
+        </audio>
+        <a class="audio-lib-cta" href="/audio">Test a similar sound &rarr;</a>
+      </article>
+      <article class="audio-lib-card">
+        <span class="audio-lib-tag">Cold Start</span>
+        <h3>Cold-Start Ticking &amp; Chatter</h3>
+        <p><strong>When it may occur:</strong> Typically heard right after starting a cold engine before oil pressure and heat stabilize.</p>
+        <p><strong>What to listen for:</strong> Sharp, rapid upper-end ticking layered over normal idle rumble.</p>
+        <audio controls preload="none" aria-label="Cold-start engine ticking recording">
+          <source src="/audio/examples/engine-ticking-cold-start.mp3" type="audio/mpeg">
+          Your browser does not support audio playback. <a href="/audio/examples/engine-ticking-cold-start.mp3">Download MP3</a>.
+        </audio>
+        <a class="audio-lib-cta" href="/audio">Test a similar sound &rarr;</a>
+      </article>
+      <article class="audio-lib-card">
+        <span class="audio-lib-tag">Startup Rattle</span>
+        <h3>Brief Metallic Rattle on Startup</h3>
+        <p><strong>When it may occur:</strong> Can appear briefly at startup or during the first few seconds after ignition.</p>
+        <p><strong>What to listen for:</strong> A quick, clattering metallic burst as the engine spins up and settles.</p>
+        <audio controls preload="none" aria-label="Startup metallic rattle recording">
+          <source src="/audio/examples/cam-adjuster-rattle-start.mp3" type="audio/mpeg">
+          Your browser does not support audio playback. <a href="/audio/examples/cam-adjuster-rattle-start.mp3">Download MP3</a>.
+        </audio>
+        <a class="audio-lib-cta" href="/audio">Test a similar sound &rarr;</a>
+      </article>
+      <article class="audio-lib-card">
+        <span class="audio-lib-tag">Idle Tap</span>
+        <h3>Rhythmic Engine Tapping at Idle</h3>
+        <p><strong>When it may occur:</strong> Often heard near the engine block or cylinder bank while idling at operating temperature.</p>
+        <p><strong>What to listen for:</strong> A steady, crisp tap repeating at regular intervals against background exhaust noise.</p>
+        <audio controls preload="none" aria-label="Rhythmic engine tapping at idle recording">
+          <source src="/audio/examples/engine-tapping-idle.mp3" type="audio/mpeg">
+          Your browser does not support audio playback. <a href="/audio/examples/engine-tapping-idle.mp3">Download MP3</a>.
+        </audio>
+        <a class="audio-lib-cta" href="/audio">Test a similar sound &rarr;</a>
+      </article>
+    </div>
+    <p class="audio-lib-note">Disclaimer: These recordings are for reference only and do not prove a specific component failure. Always combine sound clues with driving context, OBD-II data when available, and in-person inspection.</p>
+  </section>
   <section class="section" id="sounds">
     <div class="section-head">
       <h2>Common Car Noises We Analyze</h2>
