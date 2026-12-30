@@ -382,10 +382,15 @@ footer {
       <button type="button" class="launch-btn" id="launchToolBtn">Load Sound Analyzer &rarr;</button>
       <p style="margin:14px 0 0;font-size:.84rem;">Prefer to open it separately? <a href="https://heidi23982-5vovybvpxghzdhuduaairo.streamlit.app/" target="_blank" rel="noopener noreferrer" style="color:var(--accent-dark);font-weight:700;text-decoration:underline;">Open the analyzer directly</a>.</p>
     </div>
+    <div id="toolLoadingBanner" style="display:none;padding:18px 20px;border-bottom:1px solid var(--border,#cbd5e1);background:#ecfdf5;color:#065f46;font-size:.9rem;text-align:center;" role="status" aria-live="polite">
+      <strong>Starting the FixMyCarAI sound analyzer…</strong>
+      <span id="toolLoadingHint"> The hosted workspace may take 10–20 seconds to wake up. Once ready, upload or record a 5–15 second clip (OBD-II code is optional).</span>
+      <a href="https://heidi23982-5vovybvpxghzdhuduaairo.streamlit.app/" target="_blank" rel="noopener noreferrer" style="color:#047857;font-weight:700;text-decoration:underline;margin-left:6px;">Open in a new tab &rarr;</a>
+    </div>
     <iframe
       id="toolIframe"
       class="tool-iframe"
-      title="FixMyCar AI Car Sound Diagnoser"
+      title="FixMyCarAI Car Sound Analyzer"
       allow="microphone"
       loading="lazy"
     ></iframe>
@@ -632,7 +637,7 @@ footer {
         <p>Note whether the noise happens at startup, idle, acceleration, braking, turning, over bumps or at a certain speed. Also note whether the engine is cold or warm and where the sound seems to originate, if safe.</p>
       </div>
       <div class="faq-item">
-        <h3>Is the FixMyCar sound analyzer free?</h3>
+        <h3>Is the FixMyCarAI sound analyzer free?</h3>
         <p>Yes. The online analyzer is free to use in a browser and does not require a separate app download.</p>
       </div>
       <div class="faq-item">
@@ -653,13 +658,34 @@ footer {
   var btn = document.getElementById('launchToolBtn');
   var facade = document.getElementById('toolFacade');
   var iframe = document.getElementById('toolIframe');
+  var banner = document.getElementById('toolLoadingBanner');
+  var hint = document.getElementById('toolLoadingHint');
   var loaded = false;
+  var settled = false;
+  var slowTimer = null;
+
   function loadTool() {
     if (loaded) return;
     loaded = true;
-    iframe.src = 'https://heidi23982-5vovybvpxghzdhuduaairo.streamlit.app/?embed=true';
-    iframe.style.display = 'block';
     facade.style.display = 'none';
+    if (banner) banner.style.display = 'block';
+    iframe.style.display = 'block';
+
+    iframe.addEventListener('load', function() {
+      settled = true;
+      if (slowTimer) clearTimeout(slowTimer);
+      if (banner) banner.style.display = 'none';
+    });
+
+    slowTimer = setTimeout(function() {
+      if (!settled && banner && hint) {
+        banner.style.background = '#fef3c7';
+        banner.style.color = '#92400e';
+        hint.textContent = ' Taking longer than expected to load in the embedded view — you can wait a moment or open it directly.';
+      }
+    }, 12000);
+
+    iframe.src = 'https://heidi23982-5vovybvpxghzdhuduaairo.streamlit.app/?embed=true';
   }
   btn.addEventListener('click', loadTool);
   if (window.location.hash === '#try') { loadTool(); }
