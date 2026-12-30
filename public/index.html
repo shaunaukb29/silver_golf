@@ -10,21 +10,21 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="FwgoslkSBMbkNewUtM7tPOcwkoz7EQWKFT5BbkfiUBA">
-<title>Free AI Car Sound Analyzer &amp; Noise Diagnoser | FixMyCar</title>
-<meta name="description" content="Use FixMyCar’s free AI car sound analyzer to explore engine, brake and suspension noises. Record or upload a clip and review possible causes before inspection.">
+<title>Free AI Car Sound Diagnoser | Identify Car Noises - FixMyCarAI</title>
+<meta name="description" content="Use FixMyCarAI’s free AI car sound diagnoser to explore unusual engine, brake and suspension noises. Record or upload a clip and review possible causes before inspection.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://fixmycarai.vercel.app/">
 <link rel="icon" type="image/png" href="/logo.png">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="AI Car Sound Analyzer &amp; Diagnoser | Free Online Tool - FixMyCar">
-<meta property="og:description" content="Record or upload an unusual engine, brake or suspension sound and review AI-assisted suggestions with FixMyCar’s free online car sound analyzer.">
+<meta property="og:title" content="Free AI Car Sound Diagnoser | FixMyCarAI">
+<meta property="og:description" content="Record or upload a car noise and explore possible causes with FixMyCarAI’s free AI-assisted sound diagnoser.">
 <meta property="og:url" content="https://fixmycarai.vercel.app/">
-<meta property="og:site_name" content="FixMyCar">
+<meta property="og:site_name" content="FixMyCarAI">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AI Car Sound Analyzer &amp; Diagnoser | FixMyCar">
-<meta name="twitter:description" content="Record or upload an unusual car noise and review possible causes with FixMyCar’s free AI-assisted sound analyzer.">
+<meta name="twitter:title" content="Free AI Car Sound Diagnoser | FixMyCarAI">
+<meta name="twitter:description" content="Record or upload a car noise and explore possible causes with FixMyCarAI’s free AI-assisted sound diagnoser.">
 
 <script type="application/ld+json">
 {
@@ -32,12 +32,12 @@
   "@graph": [
     {
       "@type": "WebSite",
-      "name": "FixMyCar",
+      "name": "FixMyCarAI",
       "url": "https://fixmycarai.vercel.app/"
     },
     {
       "@type": "WebApplication",
-      "name": "FixMyCar AI Car Sound Analyzer",
+      "name": "FixMyCarAI Car Sound Diagnoser",
       "url": "https://fixmycarai.vercel.app/audio",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Web browser",
@@ -334,9 +334,14 @@ footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 14px 24px;
   font-size: 0.82rem;
   color: var(--muted);
 }
+.footer-links{display:flex;gap:10px 15px;flex-wrap:wrap}
+.footer-links a{color:var(--muted);font-weight:650;text-decoration:none}
+.footer-links a:hover{color:var(--ink)}
 
 /* Mobile: keep horizontal / 2-col layouts instead of vertical stacking */
 @media (max-width: 768px) {
@@ -357,8 +362,20 @@ footer {
   .sound-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
   .sound-card { padding: 12px; }
   .cta-banner { flex-direction: row; flex-wrap: wrap; padding: 20px 16px; }
+  footer{align-items:flex-start;flex-direction:column}
   .nav-links a:not(.nav-cta) { display: none; }
 }
+
+.trust-highlights{margin-top:18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.trust-highlight{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px}
+.trust-highlight strong{display:block;font-size:.98rem;margin-bottom:5px}
+.trust-highlight p{font-size:.84rem;color:var(--muted);margin:0}
+.trust-highlight .metric{font-size:1.18rem;color:var(--accent-dark);font-weight:850}
+.trust-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px;font-size:.85rem;font-weight:700}
+.trust-links a{color:var(--accent-dark);text-decoration:underline;text-underline-offset:2px}
+@media(max-width:768px){.trust-highlights{grid-template-columns:repeat(2,minmax(0,1fr))}.trust-highlight:last-child{grid-column:1/-1}}
+@media(max-width:430px){.trust-highlights{grid-template-columns:repeat(2,minmax(0,1fr))}.trust-highlight{padding:12px}}
+
 </style>
 </head>
 <body>
@@ -372,6 +389,8 @@ footer {
       <a href="#how-it-works">How it works</a>
       <a href="#sounds">Car noises</a>
       <a href="/guides/">Guides</a>
+      <a href="/about/">About</a>
+      <a href="/methodology/">How it works</a>
       <a href="/audio" class="nav-cta">Analyze Sound &rarr;</a>
     </nav>
   </div>
@@ -381,11 +400,11 @@ footer {
   <section class="hero">
     <div>
       <span class="badge">100% Free &bull; No App Download Required</span>
-      <h1>Free AI Car Sound Analyzer &amp; Diagnoser</h1>
-      <p>Use FixMyCar for AI-assisted car sound diagnosis when you hear an unusual engine, brake or suspension noise. Record a short clip or upload an existing audio or video recording, then review possible fault areas and practical observations to discuss with a mechanic. An OBD2 trouble code is optional. The analyzer provides suggestions from the sound, not confirmation that a specific part has failed.</p>
+      <h1>Free AI Car Sound Diagnoser – Identify Unusual Car Noises</h1>
+      <p>Use FixMyCarAI for AI-assisted car sound diagnosis when you hear an unusual engine, brake or suspension noise. Record a short clip or upload an existing audio or video recording, then review possible fault areas and practical observations to discuss with a mechanic. An OBD2 trouble code is optional. The analyzer provides suggestions from the sound, not confirmation that a specific part has failed.</p>
       <div class="hero-actions">
-        <a href="/audio" class="btn-primary">Try AI Car Sound Analyzer &rarr;</a>
-        <a href="#sounds" class="btn-secondary">Browse Common Noises</a>
+        <a href="/audio" class="btn-primary">Analyze My Car Sound &rarr;</a>
+        <a href="#sounds" class="btn-secondary">Explore Common Noises</a>
       </div>
     </div>
     <aside class="preview-card" aria-label="Sample acoustic report">
@@ -396,9 +415,26 @@ footer {
     </aside>
   </section>
 
+  <section class="trust-highlights" aria-label="FixMyCarAI background and testing">
+    <article class="trust-highlight">
+      <span class="metric">40,000+</span>
+      <strong>Users have tested the product</strong>
+      <p>A product-testing milestone, not a claim of diagnostic accuracy or 40,000 independently verified repairs.</p>
+    </article>
+    <article class="trust-highlight">
+      <strong>Automotive workshop experience</strong>
+      <p>Built by a product developer with experience working with automotive workshops and developing diagnostic and maintenance software.</p>
+    </article>
+    <article class="trust-highlight">
+      <strong>Clear about uncertainty</strong>
+      <p>AI suggestions are possible fault areas—not proof of a failed part or a vehicle safety assessment.</p>
+    </article>
+  </section>
+  <div class="trust-links"><a href="/about/">Meet the product and builder</a><a href="/methodology/">Read how the analyzer works</a><a href="/privacy/">Understand recording privacy</a></div>
+
   <section class="section" id="how-it-works">
     <div class="section-head">
-      <h2>How FixMyCar Works</h2>
+      <h2>How FixMyCarAI Works</h2>
       <span>Swipe or tap &rarr;</span>
     </div>
     <div class="steps-grid">
@@ -513,8 +549,8 @@ footer {
 </main>
 
 <footer>
-  <span>&copy; 2026 FixMyCar</span>
-  <span>AI-assisted triage &mdash; not a substitute for a physical inspection.</span>
+  <span>&copy; 2026 FixMyCarAI · AI-assisted triage, not a physical inspection.</span>
+  <nav class="footer-links" aria-label="Footer"><a href="/about/">About</a><a href="/methodology/">Methodology</a><a href="/guides/">Guides</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/audio">Analyzer</a></nav>
 </footer>
 
 </body>
